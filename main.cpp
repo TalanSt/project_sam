@@ -1,8 +1,9 @@
 #include <iostream>
+#include "ChessBoard.h"
 
 int main() {
-    std::cout << "Hello world!";
-
-    std::cout << "Hello talan!";
+    ChessBoard board;
+    ChessBoard board2;
+    ChessBoard board3;
     return 0;
 } 
